@@ -1,0 +1,61 @@
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Package/build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test/coverage caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+
+# Type checker / linters
+.mypy_cache/
+.dmypy.json
+.dmypy/
+.pyre/
+.pyright/
+.ruff_cache/
+
+# Environment variables
+.env
+.env.*
+!env.example
+
+# Logs
+logs/
+*.log
+
+# IDE/editor settings
+.idea/
+.vscode/
+.ropeproject/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local docker overrides
+docker-compose.override.yml
+
+# SQLite databases
+*.sqlite3
+
+
